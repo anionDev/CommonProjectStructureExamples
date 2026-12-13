@@ -1,0 +1,40 @@
+{
+  "name": "react-code-unit",
+  "version": "1.3.0",
+  "type": "module",
+  "scripts": {
+    "build": "npm run build-QualityCheck",
+    "build-Development": "tsc && vite build --mode Development",
+    "build-QualityCheck": "tsc && vite build --mode QualityCheck",
+    "build-Productive": "tsc && vite build --mode Productive",
+    "test": "npm run test-QualityCheck",
+    "test-Development": "vitest run --coverage --mode Development",
+    "test-QualityCheck": "vitest run --coverage --mode QualityCheck",
+    "test-Productive": "vitest run --coverage --mode Productive",
+    "lint": "eslint .",
+    "start": "vite --mode Development"
+  },
+  "private": true,
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@testing-library/dom": "10.4.2",
+    "@testing-library/react": "16.3.3",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.3.1",
+    "@vitest/coverage-istanbul": "5.1.2",
+    "eslint": "10.16.0",
+    "eslint-plugin-react-hooks": "7.1.1",
+    "eslint-plugin-react-refresh": "0.5.8",
+    "globals": "17.15.0",
+    "jsdom": "31.2.0",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.75.0",
+    "vite": "8.4.2",
+    "vitest": "5.1.2"
+  }
+}

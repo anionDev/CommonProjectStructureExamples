@@ -21,9 +21,9 @@
       },
       "GRYLibrary": {
         "type": "Direct",
-        "requested": "[2.1.9, 2.1.9]",
-        "resolved": "2.1.9",
-        "contentHash": "neqbbHM5NfLnt55gvKyseIAWY0ZAWHiunFnOLdXyRtnl1/usTdK+/z8GAHeryI7I8Q9/7emCudyS+lPcHv8q/g=="
+        "requested": "[2.1.12, 2.1.12]",
+        "resolved": "2.1.12",
+        "contentHash": "2nMfxr62zmwmEZz/MJZQyhAbCQPKUX+oKYLsWhteEYMYztLAb553M2W+P+2CamPhMYTqSreigJMJsSDrbURa5Q=="
       },
       "Microsoft.AspNetCore.Http": {
         "type": "Direct",
@@ -611,7 +611,7 @@
         "dependencies": {
           "CommandLineParser": "[2.9.1, 2.9.1]",
           "ExtendedXmlSerializer": "[3.10.0, 3.10.0]",
-          "GRYLibrary": "[2.1.9, 2.1.9]",
+          "GRYLibrary": "[2.1.12, 2.1.12]",
           "Microsoft.AspNetCore.Http": "[2.3.10, 2.3.10]",
           "Microsoft.CSharp": "[4.7.0, 4.7.0]",
           "Microsoft.EntityFrameworkCore.Abstractions": "[10.0.10, 10.0.10]",

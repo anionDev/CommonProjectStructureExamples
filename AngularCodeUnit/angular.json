@@ -36,6 +36,8 @@
           "builder": "@angular/build:application",
           "configurations": {
             "Productive": {
+              "optimization": true,
+              "sourceMap": false,
               "budgets": [
                 {
                   "type": "initial",
@@ -51,8 +53,8 @@
               "outputHashing": "all"
             },
             "QualityCheck": {
-              "optimization": false,
-              "sourceMap": true,
+              "optimization": true,
+              "sourceMap": false,
               "outputHashing": "all"
             },
             "Development": {

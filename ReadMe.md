@@ -11,8 +11,10 @@ Each codeunit of this repository is one such example. The examples are minimal o
 | Codeunit | Demonstrates |
 |----------|--------------|
 | `AngularCodeUnit` | an Angular-web-application |
+| `ReactCodeUnit` | a React-web-application (TypeScript, built with Vite and tested with Vitest) |
 | `CombinedBackendFrontendCodeUnit` | a reverse-proxy which serves a backend-server-application and a frontend-web-application together |
-| `FlutterCodeUnit` | a Flutter-application (Material-Design, `linux`- and `web`-build-targets) |
+| `FlutterCodeUnit` | a Flutter-application (Material-Design, `linux`-, `web`- and `android`-build-targets, the android-build uses java 21) |
+| `JavaApp` | a native android-app written in java (hello-world, built with java 21) |
 | `DotNetConsoleCodeUnit` | a .NET-console-application |
 | `DotNetLibraryCodeUnit` | a .NET-library |
 | `DotNetWebAPICodeUnit` | a .NET-web-API-application |
@@ -69,7 +71,6 @@ Examples for the following project-types do not exist yet:
 - `GradleCodeUnit`
 - `KotlinCodeUnit`
 - `PythonBackendCodeUnit`
-- `ReactCodeUnit`
 - `StaticHTMLCodeUnit`
 - `TypeScriptBackendCodeUnit`
 - `VueJSCodeUnit`

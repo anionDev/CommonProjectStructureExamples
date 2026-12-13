@@ -8,15 +8,15 @@ Material-Design hello-world-application with a single page.
 
 `FlutterCodeUnit` is built via `TFCPS_CodeUnitSpecific_Flutter` (from ScriptCollection), the same wrapper-classes
 `DartLibraryCodeUnit` uses; only the build-target-list differs (see `Other/Build/Build.py`): `FlutterCodeUnit`
-is built for the `linux`- and `web`-targets, `DartLibraryCodeUnit` has no native build-target at all. Unlike
+is built for the `linux`-, `web`- and `android`-targets, `DartLibraryCodeUnit` has no native build-target at all. Unlike
 `DartLibraryCodeUnit`, this codeunit's `pubspec.lock` is deliberately committed, because an application (unlike
 a library) should be built and tested against one reproducible, fixed set of resolved dependency-versions.
 
 ## Structure
 
 - `flutter_code_unit` contains the Flutter-application itself: `lib/main.dart` (the application, `MyApp` and
-  `HelloWorldPage`), `test` (the widget-testcases), `linux` and `web` (the platform-specific project-files for
-  the two build-targets) and `pubspec.yaml`.
+  `HelloWorldPage`), `test` (the widget-testcases), `linux`, `web` and `android` (the platform-specific
+  project-files for the three build-targets) and `pubspec.yaml`.
 - `Other` contains the scripts and the configuration which the CommonProjectStructure defines.
 
 ## Build
@@ -24,7 +24,17 @@ a library) should be built and tested against one reproducible, fixed set of res
 The codeunit is buildable by using the command `scbuildcodeunits` to build the entire product which includes
 this codeunit. Note that the `linux`-build-target is built inside a docker sibling-container (`flutter build
 linux`); the `web`-build-target and the quality-checks (`flutter analyze`, `flutter test`) run directly on the
-host.
+host. The `android`-build-target (app-bundle and apk) is built on an android-task-runner (`SCTaskRunnerAndroid`), see
+the article "RemoteBuild" of ScriptCollection for how a runner is configured.
+
+### Java-version and reproducible android-builds
+
+The android-build uses java 21. This is stated in `flutter_code_unit/android/gradle/gradle-daemon-jvm.properties`
+(`toolchainVersion=21`), which ScriptCollection requires and which gradle itself reads as well; the java-sourcecode is
+compiled for java 21 too (see `flutter_code_unit/android/app/build.gradle.kts`). The apk is built by
+`flutter build apk --release`, the way a store which builds the app from its sourcecode (for example F-Droid) builds it,
+and the dependency-metadata for Google is not added to apk and app-bundle. A productive build signs the release-build
+with the upload-key (environment-variables `Android_Signing_*`), every other build with the debug-key.
 
 ## Further information
 

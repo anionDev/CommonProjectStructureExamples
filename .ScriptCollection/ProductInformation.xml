@@ -2,5 +2,9 @@
 <productinformation xmlns="https://projects.aniondev.de/PublicProjects/Common/ProjectTemplates/-/tree/v3.0.4/Conventions/RepositoryStructure/CommonProjectStructure">
   <producttitle>CommonProjectStructureExamples</producttitle>
   <remoteaddress>https://github.com/anionDev/CommonProjectStructureExamples</remoteaddress>
-  <requiredenvironmentvariables />
+  <requiredenvironmentvariables>
+    <requiredenvironmentvariable>Runner_Android_URL</requiredenvironmentvariable>
+    <requiredenvironmentvariable>Runner_Android_Username</requiredenvironmentvariable>
+    <requiredenvironmentvariable>Runner_Android_Password</requiredenvironmentvariable>
+  </requiredenvironmentvariables>
 </productinformation>

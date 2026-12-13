@@ -25,9 +25,10 @@
 | feat-19 | unavailable | Example for a Gradle-project (`GradleCodeUnit`) is planned but does not exist yet.                        |
 | feat-20 | unavailable | Example for a Kotlin-project (`KotlinCodeUnit`) is planned but does not exist yet.                        |
 | feat-21 | unavailable | Example for a python-backend (`PythonBackendCodeUnit`) is planned but does not exist yet.                 |
-| feat-22 | unavailable | Example for a React-application (`ReactCodeUnit`) is planned but does not exist yet.                      |
+| feat-22 | available   | Example of a React-web-application (`ReactCodeUnit`).                                                     |
 | feat-23 | unavailable | Example for a static-HTML-application (`StaticHTMLCodeUnit`) is planned but does not exist yet.           |
 | feat-24 | unavailable | Example for a TypeScript-backend (`TypeScriptBackendCodeUnit`) is planned but does not exist yet.         |
+| feat-25 | available   | Example of a native android-app written in java (`JavaApp`).                                              |
 | feat-25 | unavailable | Example for a Vue.js-application (`VueJSCodeUnit`) is planned but does not exist yet.                     |
 | feat-26 | unavailable | Example for web-components (`WebComponentsCodeUnit`) is planned but does not exist yet.                   |
 | feat-27 | available   | Example of a Spring-Boot-web-API-application (`SpringAPI`).                                               |

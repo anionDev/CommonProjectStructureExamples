@@ -4,7 +4,7 @@
     <version>1.3.0</version>
     <codeunitownername>Marius Göcke</codeunitownername>
     <codeunitowneremailaddress>marius.goecke@gmail.com</codeunitowneremailaddress>
-    <properties codeunithastestablesourcecode="true" codeunithasupdatabledependencies="true" throwexceptionifcodeunitfilecannotbevalidated="true" developmentstate="Maintenance-updates only" description="The FlutterCodeUnit is a demonstration-codeunit for a Flutter-application (Material-Design, linux and web build-targets).">
+    <properties codeunithastestablesourcecode="true" codeunithasupdatabledependencies="true" throwexceptionifcodeunitfilecannotbevalidated="true" developmentstate="Maintenance-updates only" description="The FlutterCodeUnit is a demonstration-codeunit for a Flutter-application (Material-Design, linux-, web- and android-build-targets, the android-build uses java 21).">
         <testsettings minimalcodecoverageinpercent="1" />
         <pipelinedemands>
         </pipelinedemands>
