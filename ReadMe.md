@@ -8,24 +8,24 @@ Each codeunit of this repository is one such example. The examples are minimal o
 
 ## Codeunits
 
-| Codeunit | Demonstrates |
-|----------|--------------|
-| `AngularCodeUnit` | an Angular-web-application |
+| Codeunit                          | Demonstrates                                                                                      |
+| --------------------------------- | ------------------------------------------------------------------------------------------------- |
+| `AngularCodeUnit`                 | an Angular-web-application                                                                        |
 | `CombinedBackendFrontendCodeUnit` | a reverse-proxy which serves a backend-server-application and a frontend-web-application together |
-| `FlutterCodeUnit` | a Flutter-application (Material-Design, `linux`- and `web`-build-targets) |
-| `DotNetConsoleCodeUnit` | a .NET-console-application |
-| `DotNetLibraryCodeUnit` | a .NET-library |
-| `DotNetWebAPICodeUnit` | a .NET-web-API-application |
-| `DotNetWebAPIClientCodeUnit` | a C#-client for another codeunit of the same repository (`DotNetWebAPICodeUnit`) |
-| `WebAPIContainerCodeUnit` | a containerized variant of `DotNetWebAPICodeUnit` |
-| `WebAppContainerCodeUnit` | a containerized variant of `AngularCodeUnit` |
-| `PythonCodeUnit` | a python-package |
-| `MavenCodeUnit` | a maven-project |
-| `GoCodeUnit` | a go-project |
-| `RustCodeUnit` | a rust-project |
-| `DartLibraryCodeUnit` | a Dart-library |
-| `CPPLibrary` | a C++-library |
-| `CExecutable` | a C-executable which uses the library of the dependent codeunit `CPPLibrary` |
+| `FlutterCodeUnit`                 | a Flutter-application (Material-Design, `linux`- and `web`-build-targets)                         |
+| `DotNetConsoleCodeUnit`           | a .NET-console-application                                                                        |
+| `DotNetLibraryCodeUnit`           | a .NET-library                                                                                    |
+| `DotNetWebAPICodeUnit`            | a .NET-web-API-application                                                                        |
+| `DotNetWebAPIClientCodeUnit`      | a C#-client for another codeunit of the same repository (`DotNetWebAPICodeUnit`)                  |
+| `WebAPIContainerCodeUnit`         | a containerized variant of `DotNetWebAPICodeUnit`                                                 |
+| `WebAppContainerCodeUnit`         | a containerized variant of `AngularCodeUnit`                                                      |
+| `PythonCodeUnit`                  | a python-package                                                                                  |
+| `MavenCodeUnit`                   | a maven-project                                                                                   |
+| `GoCodeUnit`                      | a go-project                                                                                      |
+| `RustCodeUnit`                    | a rust-project                                                                                    |
+| `DartLibraryCodeUnit`             | a Dart-library                                                                                    |
+| `CPPLibrary`                      | a C++-library                                                                                     |
+| `CExecutable`                     | a C-executable which uses the library of the dependent codeunit `CPPLibrary`                      |
 
 `DotNetWebAPIClientCodeUnit` is the example for the case that one codeunit uses another one of the same repository: it declares `DotNetWebAPICodeUnit` in its `dependentcodeunits` and reaches it exclusively through `Other/Resources/DependentCodeUnits`.
 
