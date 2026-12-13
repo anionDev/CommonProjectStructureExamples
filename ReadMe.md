@@ -8,34 +8,28 @@ Each codeunit of this repository is one such example. The examples are minimal o
 
 ## Codeunits
 
-| Codeunit | Demonstrates |
-|----------|--------------|
-| `AngularCodeUnit` | an Angular-web-application |
-| `ReactCodeUnit` | a React-web-application (TypeScript, built with Vite and tested with Vitest) |
+| Codeunit                          | Demonstrates                                                                                      |
+| --------------------------------- | ------------------------------------------------------------------------------------------------- |
+| `AngularCodeUnit`                 | an Angular-web-application                                                                        |
 | `CombinedBackendFrontendCodeUnit` | a reverse-proxy which serves a backend-server-application and a frontend-web-application together |
-| `FlutterCodeUnit` | a Flutter-application (Material-Design, `linux`-, `web`- and `android`-build-targets, the android-build uses java 21) |
-| `JavaApp` | a native android-app written in java (hello-world, built with java 21) |
-| `DotNetConsoleCodeUnit` | a .NET-console-application |
-| `DotNetLibraryCodeUnit` | a .NET-library |
-| `DotNetWebAPICodeUnit` | a .NET-web-API-application |
-| `DotNetWebAPIClientCodeUnit` | a C#-client for another codeunit of the same repository (`DotNetWebAPICodeUnit`) |
-| `WebAPIContainerCodeUnit` | a containerized variant of `DotNetWebAPICodeUnit` |
-| `WebAppContainerCodeUnit` | a containerized variant of `AngularCodeUnit` |
-| `PythonCodeUnit` | a python-package |
-| `MavenCodeUnit` | a maven-project |
-| `SpringAPI` | a Spring-Boot-web-API-application (java, built with maven) |
-| `SpringAPIContainer` | a containerized variant of `SpringAPI` which uses `eclipse-temurin` as java-runtime |
-| `GoCodeUnit` | a go-project |
-| `RustCodeUnit` | a rust-project |
-| `DartLibraryCodeUnit` | a Dart-library |
-| `CPPLibrary` | a C++-library |
-| `CExecutable` | a C-executable which uses the library of the dependent codeunit `CPPLibrary` |
+| `FlutterCodeUnit`                 | a Flutter-application (Material-Design, `linux`- and `web`-build-targets)                         |
+| `DotNetConsoleCodeUnit`           | a .NET-console-application                                                                        |
+| `DotNetLibraryCodeUnit`           | a .NET-library                                                                                    |
+| `DotNetWebAPICodeUnit`            | a .NET-web-API-application                                                                        |
+| `DotNetWebAPIClientCodeUnit`      | a C#-client for another codeunit of the same repository (`DotNetWebAPICodeUnit`)                  |
+| `WebAPIContainerCodeUnit`         | a containerized variant of `DotNetWebAPICodeUnit`                                                 |
+| `WebAppContainerCodeUnit`         | a containerized variant of `AngularCodeUnit`                                                      |
+| `PythonCodeUnit`                  | a python-package                                                                                  |
+| `MavenCodeUnit`                   | a maven-project                                                                                   |
+| `GoCodeUnit`                      | a go-project                                                                                      |
+| `RustCodeUnit`                    | a rust-project                                                                                    |
+| `DartLibraryCodeUnit`             | a Dart-library                                                                                    |
+| `CPPLibrary`                      | a C++-library                                                                                     |
+| `CExecutable`                     | a C-executable which uses the library of the dependent codeunit `CPPLibrary`                      |
 
 `DotNetWebAPIClientCodeUnit` is the example for the case that one codeunit uses another one of the same repository: it declares `DotNetWebAPICodeUnit` in its `dependentcodeunits` and reaches it exclusively through `Other/Resources/DependentCodeUnits`.
 
 `MavenCodeUnit`, `GoCodeUnit` and `RustCodeUnit` are commandline-applications which print a greeting. They put their testcases into the project itself and not into a sibling-project `<codeunit>Tests` like the .NET-codeunits do, because that is the layout maven, go and cargo define; the respective `ReadMe.md` of the codeunit states that.
-
-`SpringAPI` provides the same example-endpoint as `DotNetWebAPICodeUnit` (`ExampleController`), implemented in java with Spring Boot. `SpringAPIContainer` packages it into an OCI-image, like `WebAPIContainerCodeUnit` does it for `DotNetWebAPICodeUnit`. Its base-image is declared through the entry `Java` of `.ScriptCollection/OCIImages/ImageDefinition.csv`.
 
 ## Development-state
 
@@ -71,6 +65,7 @@ Examples for the following project-types do not exist yet:
 - `GradleCodeUnit`
 - `KotlinCodeUnit`
 - `PythonBackendCodeUnit`
+- `ReactCodeUnit`
 - `StaticHTMLCodeUnit`
 - `TypeScriptBackendCodeUnit`
 - `VueJSCodeUnit`
@@ -88,7 +83,7 @@ See [Contributing.md](./Contributing.md) for information about that.
 
 ## Repository-structure
 
-This product uses the [CommonProjectStructure](https://projects.aniondev.de/PublicProjects/Common/ProjectTemplates/-/blob/main/Conventions/RepositoryStructure/CommonProjectStructure/CommonProjectStructure.md) as repository-structure in the version `3.0.4`, which is the version its codeunits declare in their `codeunit.xml`.
+This product uses the [CommonProjectStructure](https://projects.aniondev.de/PublicProjects/Common/ProjectTemplates/-/blob/main/Conventions/RepositoryStructure/CommonProjectStructure/CommonProjectStructure.md) as repository-structure in the version `3.0.0`, which is the version its codeunits declare in their `codeunit.xml`.
 
 ## Build
 
