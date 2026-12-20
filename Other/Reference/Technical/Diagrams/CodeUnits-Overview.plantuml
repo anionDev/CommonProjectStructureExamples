@@ -28,7 +28,7 @@ DotNetLibraryCodeUnit .. DotNetLibraryCodeUnitNote
 
 [FlutterCodeUnit]
 note as FlutterCodeUnitNote
-  The FlutterCodeUnit is a demonstration-codeunit for a Flutter-application (Material-Design, linux and web build-targets).
+  The FlutterCodeUnit is a demonstration-codeunit for a Flutter-application (Material-Design, linux-, web- and android-build-targets, the android-build uses java 21).
 end note
 FlutterCodeUnit .. FlutterCodeUnitNote
 
@@ -37,6 +37,12 @@ note as GoCodeUnitNote
   GoCodeUnit is a demonstration-codeunit for a go-project.
 end note
 GoCodeUnit .. GoCodeUnitNote
+
+[JavaApp]
+note as JavaAppNote
+  JavaApp is a demonstration-codeunit for a native android-app written in java (hello-world, built with java 21).
+end note
+JavaApp .. JavaAppNote
 
 [MavenCodeUnit]
 note as MavenCodeUnitNote
@@ -49,6 +55,12 @@ note as PythonCodeUnitNote
   PythonCodeUnit is a demonstration-codeunit for a python-package.
 end note
 PythonCodeUnit .. PythonCodeUnitNote
+
+[ReactCodeUnit]
+note as ReactCodeUnitNote
+  ReactCodeUnit is a demonstration-codeunit for a React-web-application.
+end note
+ReactCodeUnit .. ReactCodeUnitNote
 
 [RustCodeUnit]
 note as RustCodeUnitNote

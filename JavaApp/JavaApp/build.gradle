@@ -1,6 +1,8 @@
 plugins {
     id 'com.android.application' version '9.1.0'
     id 'org.cyclonedx.bom' version '3.6.1'
+    // Applied explicitly, so that every test-task has the jacoco-extension when it is configured (see below).
+    id 'jacoco'
 }
 
 android {
@@ -58,6 +60,13 @@ android {
         targetCompatibility = JavaVersion.VERSION_21
     }
 
+    testOptions {
+        unitTests {
+            // Required by robolectric, which gives the testcases the resources of the app (for example "available_cultures").
+            includeAndroidResources = true
+        }
+    }
+
     lint {
         abortOnError = true
         warningsAsErrors = false
@@ -73,10 +82,21 @@ group = 'de.aniondev.javaapp'
 version = android.defaultConfig.versionName
 
 dependencies {
+    // The ui uses Material 3 of "Material Components for Android" (https://github.com/material-components/material-components-android).
+    implementation 'com.google.android.material:material:1.14.0'
+    // AppCompatActivity, which is required by the themes and components of material, is used directly by the page of the app.
+    // AppCompatDelegate applies the theme-mode (see AppTheme) and the language (see AppCulture) which the user chose.
+    implementation 'androidx.appcompat:appcompat:1.8.0'
     testImplementation 'junit:junit:4.13.2'
+    // Runs the testcases which use classes of the android-framework (for example SharedPreferences) on the jvm.
+    testImplementation 'org.robolectric:robolectric:4.18'
 }
 
+// Robolectric loads the classes of the app with its own class-loader, so the coverage of the testcases which run with
+// robolectric is only measured if jacoco also instruments such classes.
 tasks.withType(Test).configureEach { testTask ->
+    testTask.jacoco.includeNoLocationClasses = true
+    testTask.jacoco.excludes = ['jdk.internal.*']
     // The testcases run on the android-task-runner, where only the log is visible, so a failed testcase is logged with its
     // complete message and stacktrace.
     testTask.testLogging {

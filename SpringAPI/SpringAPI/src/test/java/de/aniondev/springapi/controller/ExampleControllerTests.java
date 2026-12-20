@@ -73,6 +73,21 @@ final class ExampleControllerTests {
         .andExpect(status().isBadRequest());
   }
 
+  @Test
+  void calculateShouldReturnBadRequestForAParameterWhichIsNotANumber() throws Exception {
+    mockMvc
+        .perform(
+            get(getCalculatorRoute() + "Add").param("parameter1", "2").param("parameter2", "abc"))
+        .andExpect(status().isBadRequest());
+  }
+
+  @Test
+  void calculateShouldReturnBadRequestForAMissingParameter() throws Exception {
+    mockMvc
+        .perform(get(getCalculatorRoute() + "Add").param("parameter1", "2"))
+        .andExpect(status().isBadRequest());
+  }
+
   private String getCalculatorRoute() {
     return "/API/v" + majorVersion + "/ExampleController/Calculator/";
   }

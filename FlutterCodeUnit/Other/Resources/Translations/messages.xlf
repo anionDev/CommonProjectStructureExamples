@@ -1,0 +1,675 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0" srcLang="en">
+  <file id="flutterl10n" original="app_en.arb">
+    <unit id="appTitle">
+      <segment state="initial">
+        <source>FlutterCodeUnit</source>
+      </segment>
+    </unit>
+    <unit id="helloWorld">
+      <segment state="initial">
+        <source>Hello, World!</source>
+      </segment>
+    </unit>
+    <unit id="cultureLabel">
+      <segment state="initial">
+        <source>Language</source>
+      </segment>
+    </unit>
+    <unit id="cultureSystem">
+      <segment state="initial">
+        <source>System</source>
+      </segment>
+    </unit>
+    <unit id="cultureNameWithCountry">
+      <segment state="initial">
+        <source>{language} ({country})</source>
+      </segment>
+    </unit>
+    <unit id="themeModeLabel">
+      <segment state="initial">
+        <source>Theme</source>
+      </segment>
+    </unit>
+    <unit id="themeModeSystem">
+      <segment state="initial">
+        <source>System</source>
+      </segment>
+    </unit>
+    <unit id="themeModeLight">
+      <segment state="initial">
+        <source>Light</source>
+      </segment>
+    </unit>
+    <unit id="themeModeDark">
+      <segment state="initial">
+        <source>Dark</source>
+      </segment>
+    </unit>
+    <unit id="languageNameAf">
+      <segment state="initial">
+        <source>Afrikaans</source>
+      </segment>
+    </unit>
+    <unit id="languageNameAm">
+      <segment state="initial">
+        <source>Amharic</source>
+      </segment>
+    </unit>
+    <unit id="languageNameAr">
+      <segment state="initial">
+        <source>Arabic</source>
+      </segment>
+    </unit>
+    <unit id="languageNameAy">
+      <segment state="initial">
+        <source>Aymara</source>
+      </segment>
+    </unit>
+    <unit id="languageNameAz">
+      <segment state="initial">
+        <source>Azerbaijani</source>
+      </segment>
+    </unit>
+    <unit id="languageNameBe">
+      <segment state="initial">
+        <source>Belarusian</source>
+      </segment>
+    </unit>
+    <unit id="languageNameBg">
+      <segment state="initial">
+        <source>Bulgarian</source>
+      </segment>
+    </unit>
+    <unit id="languageNameBi">
+      <segment state="initial">
+        <source>Bislama</source>
+      </segment>
+    </unit>
+    <unit id="languageNameBn">
+      <segment state="initial">
+        <source>Bengali</source>
+      </segment>
+    </unit>
+    <unit id="languageNameBs">
+      <segment state="initial">
+        <source>Bosnian</source>
+      </segment>
+    </unit>
+    <unit id="languageNameCa">
+      <segment state="initial">
+        <source>Catalan</source>
+      </segment>
+    </unit>
+    <unit id="languageNameCs">
+      <segment state="initial">
+        <source>Czech</source>
+      </segment>
+    </unit>
+    <unit id="languageNameDa">
+      <segment state="initial">
+        <source>Danish</source>
+      </segment>
+    </unit>
+    <unit id="languageNameDe">
+      <segment state="initial">
+        <source>German</source>
+      </segment>
+    </unit>
+    <unit id="languageNameDv">
+      <segment state="initial">
+        <source>Maldivian</source>
+      </segment>
+    </unit>
+    <unit id="languageNameDz">
+      <segment state="initial">
+        <source>Dzongkha</source>
+      </segment>
+    </unit>
+    <unit id="languageNameEl">
+      <segment state="initial">
+        <source>Greek</source>
+      </segment>
+    </unit>
+    <unit id="languageNameEn">
+      <segment state="initial">
+        <source>English</source>
+      </segment>
+    </unit>
+    <unit id="languageNameEs">
+      <segment state="initial">
+        <source>Spanish</source>
+      </segment>
+    </unit>
+    <unit id="languageNameEt">
+      <segment state="initial">
+        <source>Estonian</source>
+      </segment>
+    </unit>
+    <unit id="languageNameFa">
+      <segment state="initial">
+        <source>Persian</source>
+      </segment>
+    </unit>
+    <unit id="languageNameFi">
+      <segment state="initial">
+        <source>Finnish</source>
+      </segment>
+    </unit>
+    <unit id="languageNameFil">
+      <segment state="initial">
+        <source>Filipino</source>
+      </segment>
+    </unit>
+    <unit id="languageNameFj">
+      <segment state="initial">
+        <source>Fijian</source>
+      </segment>
+    </unit>
+    <unit id="languageNameFr">
+      <segment state="initial">
+        <source>French</source>
+      </segment>
+    </unit>
+    <unit id="languageNameGa">
+      <segment state="initial">
+        <source>Irish</source>
+      </segment>
+    </unit>
+    <unit id="languageNameGn">
+      <segment state="initial">
+        <source>Guaraní</source>
+      </segment>
+    </unit>
+    <unit id="languageNameHe">
+      <segment state="initial">
+        <source>Hebrew</source>
+      </segment>
+    </unit>
+    <unit id="languageNameHi">
+      <segment state="initial">
+        <source>Hindi</source>
+      </segment>
+    </unit>
+    <unit id="languageNameHo">
+      <segment state="initial">
+        <source>Hiri Motu</source>
+      </segment>
+    </unit>
+    <unit id="languageNameHr">
+      <segment state="initial">
+        <source>Croatian</source>
+      </segment>
+    </unit>
+    <unit id="languageNameHt">
+      <segment state="initial">
+        <source>Haitian Creole</source>
+      </segment>
+    </unit>
+    <unit id="languageNameHu">
+      <segment state="initial">
+        <source>Hungarian</source>
+      </segment>
+    </unit>
+    <unit id="languageNameHy">
+      <segment state="initial">
+        <source>Armenian</source>
+      </segment>
+    </unit>
+    <unit id="languageNameHz">
+      <segment state="initial">
+        <source>Herero</source>
+      </segment>
+    </unit>
+    <unit id="languageNameId">
+      <segment state="initial">
+        <source>Indonesian</source>
+      </segment>
+    </unit>
+    <unit id="languageNameIs">
+      <segment state="initial">
+        <source>Icelandic</source>
+      </segment>
+    </unit>
+    <unit id="languageNameIt">
+      <segment state="initial">
+        <source>Italian</source>
+      </segment>
+    </unit>
+    <unit id="languageNameJa">
+      <segment state="initial">
+        <source>Japanese</source>
+      </segment>
+    </unit>
+    <unit id="languageNameKa">
+      <segment state="initial">
+        <source>Georgian</source>
+      </segment>
+    </unit>
+    <unit id="languageNameKg">
+      <segment state="initial">
+        <source>Kikongo</source>
+      </segment>
+    </unit>
+    <unit id="languageNameKk">
+      <segment state="initial">
+        <source>Kazakh</source>
+      </segment>
+    </unit>
+    <unit id="languageNameKm">
+      <segment state="initial">
+        <source>Khmer</source>
+      </segment>
+    </unit>
+    <unit id="languageNameKo">
+      <segment state="initial">
+        <source>Korean</source>
+      </segment>
+    </unit>
+    <unit id="languageNameKy">
+      <segment state="initial">
+        <source>Kyrgyz</source>
+      </segment>
+    </unit>
+    <unit id="languageNameLa">
+      <segment state="initial">
+        <source>Latin</source>
+      </segment>
+    </unit>
+    <unit id="languageNameLb">
+      <segment state="initial">
+        <source>Luxembourgish</source>
+      </segment>
+    </unit>
+    <unit id="languageNameLn">
+      <segment state="initial">
+        <source>Lingala</source>
+      </segment>
+    </unit>
+    <unit id="languageNameLo">
+      <segment state="initial">
+        <source>Lao</source>
+      </segment>
+    </unit>
+    <unit id="languageNameLt">
+      <segment state="initial">
+        <source>Lithuanian</source>
+      </segment>
+    </unit>
+    <unit id="languageNameLv">
+      <segment state="initial">
+        <source>Latvian</source>
+      </segment>
+    </unit>
+    <unit id="languageNameMg">
+      <segment state="initial">
+        <source>Malagasy</source>
+      </segment>
+    </unit>
+    <unit id="languageNameMh">
+      <segment state="initial">
+        <source>Marshallese</source>
+      </segment>
+    </unit>
+    <unit id="languageNameMi">
+      <segment state="initial">
+        <source>Māori</source>
+      </segment>
+    </unit>
+    <unit id="languageNameMk">
+      <segment state="initial">
+        <source>Macedonian</source>
+      </segment>
+    </unit>
+    <unit id="languageNameMn">
+      <segment state="initial">
+        <source>Mongolian</source>
+      </segment>
+    </unit>
+    <unit id="languageNameMs">
+      <segment state="initial">
+        <source>Malay</source>
+      </segment>
+    </unit>
+    <unit id="languageNameMt">
+      <segment state="initial">
+        <source>Maltese</source>
+      </segment>
+    </unit>
+    <unit id="languageNameMy">
+      <segment state="initial">
+        <source>Burmese</source>
+      </segment>
+    </unit>
+    <unit id="languageNameNa">
+      <segment state="initial">
+        <source>Nauru</source>
+      </segment>
+    </unit>
+    <unit id="languageNameNb">
+      <segment state="initial">
+        <source>Norwegian Bokmål</source>
+      </segment>
+    </unit>
+    <unit id="languageNameNd">
+      <segment state="initial">
+        <source>Northern Ndebele</source>
+      </segment>
+    </unit>
+    <unit id="languageNameNe">
+      <segment state="initial">
+        <source>Nepali</source>
+      </segment>
+    </unit>
+    <unit id="languageNameNg">
+      <segment state="initial">
+        <source>Ndonga</source>
+      </segment>
+    </unit>
+    <unit id="languageNameNl">
+      <segment state="initial">
+        <source>Dutch</source>
+      </segment>
+    </unit>
+    <unit id="languageNameNn">
+      <segment state="initial">
+        <source>Norwegian Nynorsk</source>
+      </segment>
+    </unit>
+    <unit id="languageNameNr">
+      <segment state="initial">
+        <source>Southern Ndebele</source>
+      </segment>
+    </unit>
+    <unit id="languageNameNy">
+      <segment state="initial">
+        <source>Chewa</source>
+      </segment>
+    </unit>
+    <unit id="languageNamePl">
+      <segment state="initial">
+        <source>Polish</source>
+      </segment>
+    </unit>
+    <unit id="languageNamePs">
+      <segment state="initial">
+        <source>Pashto</source>
+      </segment>
+    </unit>
+    <unit id="languageNamePt">
+      <segment state="initial">
+        <source>Portuguese</source>
+      </segment>
+    </unit>
+    <unit id="languageNameQu">
+      <segment state="initial">
+        <source>Quechua</source>
+      </segment>
+    </unit>
+    <unit id="languageNameRm">
+      <segment state="initial">
+        <source>Romansh</source>
+      </segment>
+    </unit>
+    <unit id="languageNameRn">
+      <segment state="initial">
+        <source>Kirundi</source>
+      </segment>
+    </unit>
+    <unit id="languageNameRo">
+      <segment state="initial">
+        <source>Romanian</source>
+      </segment>
+    </unit>
+    <unit id="languageNameRu">
+      <segment state="initial">
+        <source>Russian</source>
+      </segment>
+    </unit>
+    <unit id="languageNameRw">
+      <segment state="initial">
+        <source>Kinyarwanda</source>
+      </segment>
+    </unit>
+    <unit id="languageNameSg">
+      <segment state="initial">
+        <source>Sango</source>
+      </segment>
+    </unit>
+    <unit id="languageNameSi">
+      <segment state="initial">
+        <source>Sinhala</source>
+      </segment>
+    </unit>
+    <unit id="languageNameSk">
+      <segment state="initial">
+        <source>Slovak</source>
+      </segment>
+    </unit>
+    <unit id="languageNameSl">
+      <segment state="initial">
+        <source>Slovene</source>
+      </segment>
+    </unit>
+    <unit id="languageNameSm">
+      <segment state="initial">
+        <source>Samoan</source>
+      </segment>
+    </unit>
+    <unit id="languageNameSn">
+      <segment state="initial">
+        <source>Shona</source>
+      </segment>
+    </unit>
+    <unit id="languageNameSo">
+      <segment state="initial">
+        <source>Somali</source>
+      </segment>
+    </unit>
+    <unit id="languageNameSq">
+      <segment state="initial">
+        <source>Albanian</source>
+      </segment>
+    </unit>
+    <unit id="languageNameSr">
+      <segment state="initial">
+        <source>Serbian</source>
+      </segment>
+    </unit>
+    <unit id="languageNameSs">
+      <segment state="initial">
+        <source>Swazi</source>
+      </segment>
+    </unit>
+    <unit id="languageNameSt">
+      <segment state="initial">
+        <source>Sotho</source>
+      </segment>
+    </unit>
+    <unit id="languageNameSv">
+      <segment state="initial">
+        <source>Swedish</source>
+      </segment>
+    </unit>
+    <unit id="languageNameSw">
+      <segment state="initial">
+        <source>Swahili</source>
+      </segment>
+    </unit>
+    <unit id="languageNameTa">
+      <segment state="initial">
+        <source>Tamil</source>
+      </segment>
+    </unit>
+    <unit id="languageNameTg">
+      <segment state="initial">
+        <source>Tajik</source>
+      </segment>
+    </unit>
+    <unit id="languageNameTh">
+      <segment state="initial">
+        <source>Thai</source>
+      </segment>
+    </unit>
+    <unit id="languageNameTi">
+      <segment state="initial">
+        <source>Tigrinya</source>
+      </segment>
+    </unit>
+    <unit id="languageNameTk">
+      <segment state="initial">
+        <source>Turkmen</source>
+      </segment>
+    </unit>
+    <unit id="languageNameTn">
+      <segment state="initial">
+        <source>Tswana</source>
+      </segment>
+    </unit>
+    <unit id="languageNameTo">
+      <segment state="initial">
+        <source>Tongan</source>
+      </segment>
+    </unit>
+    <unit id="languageNameTr">
+      <segment state="initial">
+        <source>Turkish</source>
+      </segment>
+    </unit>
+    <unit id="languageNameTs">
+      <segment state="initial">
+        <source>Tsonga</source>
+      </segment>
+    </unit>
+    <unit id="languageNameUk">
+      <segment state="initial">
+        <source>Ukrainian</source>
+      </segment>
+    </unit>
+    <unit id="languageNameUr">
+      <segment state="initial">
+        <source>Urdu</source>
+      </segment>
+    </unit>
+    <unit id="languageNameUz">
+      <segment state="initial">
+        <source>Uzbek</source>
+      </segment>
+    </unit>
+    <unit id="languageNameVe">
+      <segment state="initial">
+        <source>Venda</source>
+      </segment>
+    </unit>
+    <unit id="languageNameVi">
+      <segment state="initial">
+        <source>Vietnamese</source>
+      </segment>
+    </unit>
+    <unit id="languageNameXh">
+      <segment state="initial">
+        <source>Xhosa</source>
+      </segment>
+    </unit>
+    <unit id="languageNameZh">
+      <segment state="initial">
+        <source>Chinese</source>
+      </segment>
+    </unit>
+    <unit id="languageNameZu">
+      <segment state="initial">
+        <source>Zulu</source>
+      </segment>
+    </unit>
+    <unit id="countryNameAr">
+      <segment state="initial">
+        <source>Argentina</source>
+      </segment>
+    </unit>
+    <unit id="countryNameAt">
+      <segment state="initial">
+        <source>Austria</source>
+      </segment>
+    </unit>
+    <unit id="countryNameBr">
+      <segment state="initial">
+        <source>Brazil</source>
+      </segment>
+    </unit>
+    <unit id="countryNameCh">
+      <segment state="initial">
+        <source>Switzerland</source>
+      </segment>
+    </unit>
+    <unit id="countryNameCl">
+      <segment state="initial">
+        <source>Chile</source>
+      </segment>
+    </unit>
+    <unit id="countryNameCo">
+      <segment state="initial">
+        <source>Colombia</source>
+      </segment>
+    </unit>
+    <unit id="countryNameCr">
+      <segment state="initial">
+        <source>Costa Rica</source>
+      </segment>
+    </unit>
+    <unit id="countryNameDo">
+      <segment state="initial">
+        <source>Dominican Republic</source>
+      </segment>
+    </unit>
+    <unit id="countryNameDz">
+      <segment state="initial">
+        <source>Algeria</source>
+      </segment>
+    </unit>
+    <unit id="countryNameEc">
+      <segment state="initial">
+        <source>Ecuador</source>
+      </segment>
+    </unit>
+    <unit id="countryNameEg">
+      <segment state="initial">
+        <source>Egypt</source>
+      </segment>
+    </unit>
+    <unit id="countryNameGb">
+      <segment state="initial">
+        <source>United Kingdom</source>
+      </segment>
+    </unit>
+    <unit id="countryNameLy">
+      <segment state="initial">
+        <source>Libya</source>
+      </segment>
+    </unit>
+    <unit id="countryNameMa">
+      <segment state="initial">
+        <source>Morocco</source>
+      </segment>
+    </unit>
+    <unit id="countryNameMx">
+      <segment state="initial">
+        <source>Mexico</source>
+      </segment>
+    </unit>
+    <unit id="countryNameSd">
+      <segment state="initial">
+        <source>Sudan</source>
+      </segment>
+    </unit>
+    <unit id="countryNameTn">
+      <segment state="initial">
+        <source>Tunisia</source>
+      </segment>
+    </unit>
+    <unit id="countryNameVe">
+      <segment state="initial">
+        <source>Venezuela</source>
+      </segment>
+    </unit>
+  </file>
+</xliff>

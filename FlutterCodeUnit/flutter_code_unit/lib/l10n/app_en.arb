@@ -1,0 +1,547 @@
+{
+  "@@locale": "en",
+  "appTitle": "FlutterCodeUnit",
+  "@appTitle": {
+    "description": "The title of the application."
+  },
+  "helloWorld": "Hello, World!",
+  "@helloWorld": {
+    "description": "The greeting shown on the main page."
+  },
+  "cultureLabel": "Language",
+  "@cultureLabel": {
+    "description": "The label of the selection of the culture in which the texts are displayed."
+  },
+  "cultureSystem": "System",
+  "@cultureSystem": {
+    "description": "The option of the culture-selection which follows the culture of the device."
+  },
+  "cultureNameWithCountry": "{language} ({country})",
+  "@cultureNameWithCountry": {
+    "description": "The readable name of a culture which consists of a language and a country, for example \"German (Austria)\".",
+    "placeholders": {
+      "language": {
+        "type": "String"
+      },
+      "country": {
+        "type": "String"
+      }
+    }
+  },
+  "themeModeLabel": "Theme",
+  "@themeModeLabel": {
+    "description": "The label of the selection of the theme-mode."
+  },
+  "themeModeSystem": "System",
+  "@themeModeSystem": {
+    "description": "The theme-mode which follows the setting of the device."
+  },
+  "themeModeLight": "Light",
+  "@themeModeLight": {
+    "description": "The light theme-mode."
+  },
+  "themeModeDark": "Dark",
+  "@themeModeDark": {
+    "description": "The dark theme-mode."
+  },
+  "languageNameAf": "Afrikaans",
+  "@languageNameAf": {
+    "description": "The name of the language with the code \"af\"."
+  },
+  "languageNameAm": "Amharic",
+  "@languageNameAm": {
+    "description": "The name of the language with the code \"am\"."
+  },
+  "languageNameAr": "Arabic",
+  "@languageNameAr": {
+    "description": "The name of the language with the code \"ar\"."
+  },
+  "languageNameAy": "Aymara",
+  "@languageNameAy": {
+    "description": "The name of the language with the code \"ay\"."
+  },
+  "languageNameAz": "Azerbaijani",
+  "@languageNameAz": {
+    "description": "The name of the language with the code \"az\"."
+  },
+  "languageNameBe": "Belarusian",
+  "@languageNameBe": {
+    "description": "The name of the language with the code \"be\"."
+  },
+  "languageNameBg": "Bulgarian",
+  "@languageNameBg": {
+    "description": "The name of the language with the code \"bg\"."
+  },
+  "languageNameBi": "Bislama",
+  "@languageNameBi": {
+    "description": "The name of the language with the code \"bi\"."
+  },
+  "languageNameBn": "Bengali",
+  "@languageNameBn": {
+    "description": "The name of the language with the code \"bn\"."
+  },
+  "languageNameBs": "Bosnian",
+  "@languageNameBs": {
+    "description": "The name of the language with the code \"bs\"."
+  },
+  "languageNameCa": "Catalan",
+  "@languageNameCa": {
+    "description": "The name of the language with the code \"ca\"."
+  },
+  "languageNameCs": "Czech",
+  "@languageNameCs": {
+    "description": "The name of the language with the code \"cs\"."
+  },
+  "languageNameDa": "Danish",
+  "@languageNameDa": {
+    "description": "The name of the language with the code \"da\"."
+  },
+  "languageNameDe": "German",
+  "@languageNameDe": {
+    "description": "The name of the language with the code \"de\"."
+  },
+  "languageNameDv": "Maldivian",
+  "@languageNameDv": {
+    "description": "The name of the language with the code \"dv\"."
+  },
+  "languageNameDz": "Dzongkha",
+  "@languageNameDz": {
+    "description": "The name of the language with the code \"dz\"."
+  },
+  "languageNameEl": "Greek",
+  "@languageNameEl": {
+    "description": "The name of the language with the code \"el\"."
+  },
+  "languageNameEn": "English",
+  "@languageNameEn": {
+    "description": "The name of the language with the code \"en\"."
+  },
+  "languageNameEs": "Spanish",
+  "@languageNameEs": {
+    "description": "The name of the language with the code \"es\"."
+  },
+  "languageNameEt": "Estonian",
+  "@languageNameEt": {
+    "description": "The name of the language with the code \"et\"."
+  },
+  "languageNameFa": "Persian",
+  "@languageNameFa": {
+    "description": "The name of the language with the code \"fa\"."
+  },
+  "languageNameFi": "Finnish",
+  "@languageNameFi": {
+    "description": "The name of the language with the code \"fi\"."
+  },
+  "languageNameFil": "Filipino",
+  "@languageNameFil": {
+    "description": "The name of the language with the code \"fil\"."
+  },
+  "languageNameFj": "Fijian",
+  "@languageNameFj": {
+    "description": "The name of the language with the code \"fj\"."
+  },
+  "languageNameFr": "French",
+  "@languageNameFr": {
+    "description": "The name of the language with the code \"fr\"."
+  },
+  "languageNameGa": "Irish",
+  "@languageNameGa": {
+    "description": "The name of the language with the code \"ga\"."
+  },
+  "languageNameGn": "Guaraní",
+  "@languageNameGn": {
+    "description": "The name of the language with the code \"gn\"."
+  },
+  "languageNameHe": "Hebrew",
+  "@languageNameHe": {
+    "description": "The name of the language with the code \"he\"."
+  },
+  "languageNameHi": "Hindi",
+  "@languageNameHi": {
+    "description": "The name of the language with the code \"hi\"."
+  },
+  "languageNameHo": "Hiri Motu",
+  "@languageNameHo": {
+    "description": "The name of the language with the code \"ho\"."
+  },
+  "languageNameHr": "Croatian",
+  "@languageNameHr": {
+    "description": "The name of the language with the code \"hr\"."
+  },
+  "languageNameHt": "Haitian Creole",
+  "@languageNameHt": {
+    "description": "The name of the language with the code \"ht\"."
+  },
+  "languageNameHu": "Hungarian",
+  "@languageNameHu": {
+    "description": "The name of the language with the code \"hu\"."
+  },
+  "languageNameHy": "Armenian",
+  "@languageNameHy": {
+    "description": "The name of the language with the code \"hy\"."
+  },
+  "languageNameHz": "Herero",
+  "@languageNameHz": {
+    "description": "The name of the language with the code \"hz\"."
+  },
+  "languageNameId": "Indonesian",
+  "@languageNameId": {
+    "description": "The name of the language with the code \"id\"."
+  },
+  "languageNameIs": "Icelandic",
+  "@languageNameIs": {
+    "description": "The name of the language with the code \"is\"."
+  },
+  "languageNameIt": "Italian",
+  "@languageNameIt": {
+    "description": "The name of the language with the code \"it\"."
+  },
+  "languageNameJa": "Japanese",
+  "@languageNameJa": {
+    "description": "The name of the language with the code \"ja\"."
+  },
+  "languageNameKa": "Georgian",
+  "@languageNameKa": {
+    "description": "The name of the language with the code \"ka\"."
+  },
+  "languageNameKg": "Kikongo",
+  "@languageNameKg": {
+    "description": "The name of the language with the code \"kg\"."
+  },
+  "languageNameKk": "Kazakh",
+  "@languageNameKk": {
+    "description": "The name of the language with the code \"kk\"."
+  },
+  "languageNameKm": "Khmer",
+  "@languageNameKm": {
+    "description": "The name of the language with the code \"km\"."
+  },
+  "languageNameKo": "Korean",
+  "@languageNameKo": {
+    "description": "The name of the language with the code \"ko\"."
+  },
+  "languageNameKy": "Kyrgyz",
+  "@languageNameKy": {
+    "description": "The name of the language with the code \"ky\"."
+  },
+  "languageNameLa": "Latin",
+  "@languageNameLa": {
+    "description": "The name of the language with the code \"la\"."
+  },
+  "languageNameLb": "Luxembourgish",
+  "@languageNameLb": {
+    "description": "The name of the language with the code \"lb\"."
+  },
+  "languageNameLn": "Lingala",
+  "@languageNameLn": {
+    "description": "The name of the language with the code \"ln\"."
+  },
+  "languageNameLo": "Lao",
+  "@languageNameLo": {
+    "description": "The name of the language with the code \"lo\"."
+  },
+  "languageNameLt": "Lithuanian",
+  "@languageNameLt": {
+    "description": "The name of the language with the code \"lt\"."
+  },
+  "languageNameLv": "Latvian",
+  "@languageNameLv": {
+    "description": "The name of the language with the code \"lv\"."
+  },
+  "languageNameMg": "Malagasy",
+  "@languageNameMg": {
+    "description": "The name of the language with the code \"mg\"."
+  },
+  "languageNameMh": "Marshallese",
+  "@languageNameMh": {
+    "description": "The name of the language with the code \"mh\"."
+  },
+  "languageNameMi": "Māori",
+  "@languageNameMi": {
+    "description": "The name of the language with the code \"mi\"."
+  },
+  "languageNameMk": "Macedonian",
+  "@languageNameMk": {
+    "description": "The name of the language with the code \"mk\"."
+  },
+  "languageNameMn": "Mongolian",
+  "@languageNameMn": {
+    "description": "The name of the language with the code \"mn\"."
+  },
+  "languageNameMs": "Malay",
+  "@languageNameMs": {
+    "description": "The name of the language with the code \"ms\"."
+  },
+  "languageNameMt": "Maltese",
+  "@languageNameMt": {
+    "description": "The name of the language with the code \"mt\"."
+  },
+  "languageNameMy": "Burmese",
+  "@languageNameMy": {
+    "description": "The name of the language with the code \"my\"."
+  },
+  "languageNameNa": "Nauru",
+  "@languageNameNa": {
+    "description": "The name of the language with the code \"na\"."
+  },
+  "languageNameNb": "Norwegian Bokmål",
+  "@languageNameNb": {
+    "description": "The name of the language with the code \"nb\"."
+  },
+  "languageNameNd": "Northern Ndebele",
+  "@languageNameNd": {
+    "description": "The name of the language with the code \"nd\"."
+  },
+  "languageNameNe": "Nepali",
+  "@languageNameNe": {
+    "description": "The name of the language with the code \"ne\"."
+  },
+  "languageNameNg": "Ndonga",
+  "@languageNameNg": {
+    "description": "The name of the language with the code \"ng\"."
+  },
+  "languageNameNl": "Dutch",
+  "@languageNameNl": {
+    "description": "The name of the language with the code \"nl\"."
+  },
+  "languageNameNn": "Norwegian Nynorsk",
+  "@languageNameNn": {
+    "description": "The name of the language with the code \"nn\"."
+  },
+  "languageNameNr": "Southern Ndebele",
+  "@languageNameNr": {
+    "description": "The name of the language with the code \"nr\"."
+  },
+  "languageNameNy": "Chewa",
+  "@languageNameNy": {
+    "description": "The name of the language with the code \"ny\"."
+  },
+  "languageNamePl": "Polish",
+  "@languageNamePl": {
+    "description": "The name of the language with the code \"pl\"."
+  },
+  "languageNamePs": "Pashto",
+  "@languageNamePs": {
+    "description": "The name of the language with the code \"ps\"."
+  },
+  "languageNamePt": "Portuguese",
+  "@languageNamePt": {
+    "description": "The name of the language with the code \"pt\"."
+  },
+  "languageNameQu": "Quechua",
+  "@languageNameQu": {
+    "description": "The name of the language with the code \"qu\"."
+  },
+  "languageNameRm": "Romansh",
+  "@languageNameRm": {
+    "description": "The name of the language with the code \"rm\"."
+  },
+  "languageNameRn": "Kirundi",
+  "@languageNameRn": {
+    "description": "The name of the language with the code \"rn\"."
+  },
+  "languageNameRo": "Romanian",
+  "@languageNameRo": {
+    "description": "The name of the language with the code \"ro\"."
+  },
+  "languageNameRu": "Russian",
+  "@languageNameRu": {
+    "description": "The name of the language with the code \"ru\"."
+  },
+  "languageNameRw": "Kinyarwanda",
+  "@languageNameRw": {
+    "description": "The name of the language with the code \"rw\"."
+  },
+  "languageNameSg": "Sango",
+  "@languageNameSg": {
+    "description": "The name of the language with the code \"sg\"."
+  },
+  "languageNameSi": "Sinhala",
+  "@languageNameSi": {
+    "description": "The name of the language with the code \"si\"."
+  },
+  "languageNameSk": "Slovak",
+  "@languageNameSk": {
+    "description": "The name of the language with the code \"sk\"."
+  },
+  "languageNameSl": "Slovene",
+  "@languageNameSl": {
+    "description": "The name of the language with the code \"sl\"."
+  },
+  "languageNameSm": "Samoan",
+  "@languageNameSm": {
+    "description": "The name of the language with the code \"sm\"."
+  },
+  "languageNameSn": "Shona",
+  "@languageNameSn": {
+    "description": "The name of the language with the code \"sn\"."
+  },
+  "languageNameSo": "Somali",
+  "@languageNameSo": {
+    "description": "The name of the language with the code \"so\"."
+  },
+  "languageNameSq": "Albanian",
+  "@languageNameSq": {
+    "description": "The name of the language with the code \"sq\"."
+  },
+  "languageNameSr": "Serbian",
+  "@languageNameSr": {
+    "description": "The name of the language with the code \"sr\"."
+  },
+  "languageNameSs": "Swazi",
+  "@languageNameSs": {
+    "description": "The name of the language with the code \"ss\"."
+  },
+  "languageNameSt": "Sotho",
+  "@languageNameSt": {
+    "description": "The name of the language with the code \"st\"."
+  },
+  "languageNameSv": "Swedish",
+  "@languageNameSv": {
+    "description": "The name of the language with the code \"sv\"."
+  },
+  "languageNameSw": "Swahili",
+  "@languageNameSw": {
+    "description": "The name of the language with the code \"sw\"."
+  },
+  "languageNameTa": "Tamil",
+  "@languageNameTa": {
+    "description": "The name of the language with the code \"ta\"."
+  },
+  "languageNameTg": "Tajik",
+  "@languageNameTg": {
+    "description": "The name of the language with the code \"tg\"."
+  },
+  "languageNameTh": "Thai",
+  "@languageNameTh": {
+    "description": "The name of the language with the code \"th\"."
+  },
+  "languageNameTi": "Tigrinya",
+  "@languageNameTi": {
+    "description": "The name of the language with the code \"ti\"."
+  },
+  "languageNameTk": "Turkmen",
+  "@languageNameTk": {
+    "description": "The name of the language with the code \"tk\"."
+  },
+  "languageNameTn": "Tswana",
+  "@languageNameTn": {
+    "description": "The name of the language with the code \"tn\"."
+  },
+  "languageNameTo": "Tongan",
+  "@languageNameTo": {
+    "description": "The name of the language with the code \"to\"."
+  },
+  "languageNameTr": "Turkish",
+  "@languageNameTr": {
+    "description": "The name of the language with the code \"tr\"."
+  },
+  "languageNameTs": "Tsonga",
+  "@languageNameTs": {
+    "description": "The name of the language with the code \"ts\"."
+  },
+  "languageNameUk": "Ukrainian",
+  "@languageNameUk": {
+    "description": "The name of the language with the code \"uk\"."
+  },
+  "languageNameUr": "Urdu",
+  "@languageNameUr": {
+    "description": "The name of the language with the code \"ur\"."
+  },
+  "languageNameUz": "Uzbek",
+  "@languageNameUz": {
+    "description": "The name of the language with the code \"uz\"."
+  },
+  "languageNameVe": "Venda",
+  "@languageNameVe": {
+    "description": "The name of the language with the code \"ve\"."
+  },
+  "languageNameVi": "Vietnamese",
+  "@languageNameVi": {
+    "description": "The name of the language with the code \"vi\"."
+  },
+  "languageNameXh": "Xhosa",
+  "@languageNameXh": {
+    "description": "The name of the language with the code \"xh\"."
+  },
+  "languageNameZh": "Chinese",
+  "@languageNameZh": {
+    "description": "The name of the language with the code \"zh\"."
+  },
+  "languageNameZu": "Zulu",
+  "@languageNameZu": {
+    "description": "The name of the language with the code \"zu\"."
+  },
+  "countryNameAr": "Argentina",
+  "@countryNameAr": {
+    "description": "The name of the country with the code \"AR\"."
+  },
+  "countryNameAt": "Austria",
+  "@countryNameAt": {
+    "description": "The name of the country with the code \"AT\"."
+  },
+  "countryNameBr": "Brazil",
+  "@countryNameBr": {
+    "description": "The name of the country with the code \"BR\"."
+  },
+  "countryNameCh": "Switzerland",
+  "@countryNameCh": {
+    "description": "The name of the country with the code \"CH\"."
+  },
+  "countryNameCl": "Chile",
+  "@countryNameCl": {
+    "description": "The name of the country with the code \"CL\"."
+  },
+  "countryNameCo": "Colombia",
+  "@countryNameCo": {
+    "description": "The name of the country with the code \"CO\"."
+  },
+  "countryNameCr": "Costa Rica",
+  "@countryNameCr": {
+    "description": "The name of the country with the code \"CR\"."
+  },
+  "countryNameDo": "Dominican Republic",
+  "@countryNameDo": {
+    "description": "The name of the country with the code \"DO\"."
+  },
+  "countryNameDz": "Algeria",
+  "@countryNameDz": {
+    "description": "The name of the country with the code \"DZ\"."
+  },
+  "countryNameEc": "Ecuador",
+  "@countryNameEc": {
+    "description": "The name of the country with the code \"EC\"."
+  },
+  "countryNameEg": "Egypt",
+  "@countryNameEg": {
+    "description": "The name of the country with the code \"EG\"."
+  },
+  "countryNameGb": "United Kingdom",
+  "@countryNameGb": {
+    "description": "The name of the country with the code \"GB\"."
+  },
+  "countryNameLy": "Libya",
+  "@countryNameLy": {
+    "description": "The name of the country with the code \"LY\"."
+  },
+  "countryNameMa": "Morocco",
+  "@countryNameMa": {
+    "description": "The name of the country with the code \"MA\"."
+  },
+  "countryNameMx": "Mexico",
+  "@countryNameMx": {
+    "description": "The name of the country with the code \"MX\"."
+  },
+  "countryNameSd": "Sudan",
+  "@countryNameSd": {
+    "description": "The name of the country with the code \"SD\"."
+  },
+  "countryNameTn": "Tunisia",
+  "@countryNameTn": {
+    "description": "The name of the country with the code \"TN\"."
+  },
+  "countryNameVe": "Venezuela",
+  "@countryNameVe": {
+    "description": "The name of the country with the code \"VE\"."
+  }
+}

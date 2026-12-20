@@ -1,4 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- The english texts of the app. They are the source of the translations: Other/CommonTasks.py writes them into
+     "Other/Resources/Translations/messages.xlf" and generates the localized values-folders out of the translations. -->
 <resources>
-    <string name="app_name">JavaApp</string>
+    <string name="app_name" translatable="false">JavaApp</string>
+    <string name="greeting">Hello %1$s!</string>
+    <string name="greeting_name">World</string>
+    <string name="theme_mode">Theme</string>
+    <string name="theme_mode_system">System</string>
+    <string name="theme_mode_light">Light</string>
+    <string name="theme_mode_dark">Dark</string>
+    <string name="language">Language</string>
+    <string name="language_system">System default</string>
 </resources>

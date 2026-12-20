@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0" srcLang="en" trgLang="ru">
+  <file id="messages" original="src/i18n/messages.ts">
+    <unit id="app.click-count">
+      <segment state="initial" subState="sc:fallback">
+        <source>Clicked {count} times</source>
+        <target>Clicked {count} times</target>
+      </segment>
+    </unit>
+    <unit id="app.greeting">
+      <segment state="initial" subState="sc:fallback">
+        <source>Hello World!</source>
+        <target>Hello World!</target>
+      </segment>
+    </unit>
+    <unit id="culture.label">
+      <segment state="initial" subState="sc:fallback">
+        <source>Language</source>
+        <target>Language</target>
+      </segment>
+    </unit>
+    <unit id="culture.system">
+      <segment state="initial" subState="sc:fallback">
+        <source>System language</source>
+        <target>System language</target>
+      </segment>
+    </unit>
+    <unit id="theme-mode.dark">
+      <segment state="initial" subState="sc:fallback">
+        <source>Dark</source>
+        <target>Dark</target>
+      </segment>
+    </unit>
+    <unit id="theme-mode.label">
+      <segment state="initial" subState="sc:fallback">
+        <source>Color scheme</source>
+        <target>Color scheme</target>
+      </segment>
+    </unit>
+    <unit id="theme-mode.light">
+      <segment state="initial" subState="sc:fallback">
+        <source>Light</source>
+        <target>Light</target>
+      </segment>
+    </unit>
+    <unit id="theme-mode.system">
+      <segment state="initial" subState="sc:fallback">
+        <source>System</source>
+        <target>System</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>

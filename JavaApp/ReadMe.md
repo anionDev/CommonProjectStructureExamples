@@ -4,7 +4,7 @@
 
 `JavaApp` is the demonstration-codeunit for a native android-app written in java. It shows which shape such a codeunit
 has in a repository which implements the CommonProjectStructure, not a realistic application: it is a hello-world-app
-with a single page.
+with a single page, which shows the greeting and lets the user choose the theme-mode and the language.
 
 `JavaApp` is built via `TFCPS_CodeUnitSpecific_Android` (from ScriptCollection).
 
@@ -16,7 +16,45 @@ layout gradle and the android-gradle-plugin define.
 - `JavaApp/src/main/java/de/aniondev/javaapp/MainActivity.java`: the only page of the app.
 - `JavaApp/src/main/java/de/aniondev/javaapp/Greeting.java`: creates the greeting the page shows. It does not depend on
   the android-framework, so it is tested with jvm-unit-tests (`JavaApp/src/test`).
+- `JavaApp/src/main/java/de/aniondev/javaapp/ThemeMode.java` and `AppTheme.java`: the theme-modes and the stored choice
+  of the user (see "Colors and theme-modes").
+- `JavaApp/src/main/java/de/aniondev/javaapp/JavaAppApplication.java`: applies the chosen theme-mode when the app starts.
+- `JavaApp/src/main/java/de/aniondev/javaapp/AppCulture.java`: the language which the user chose (see "Translations").
 - `Other` contains the scripts and the configuration which the CommonProjectStructure defines.
+
+## Colors and theme-modes
+
+The user-interface uses Material 3 of the library "Material Components for Android" (`com.google.android.material`),
+and the page is an `AppCompatActivity`.
+
+- The colors are defined only in the two palettes `JavaApp/src/main/res/values/colors.xml` (light-mode) and
+  `JavaApp/src/main/res/values-night/colors.xml` (dark-mode), which define the same color-names. To change the
+  appearance of the app, only these files are changed.
+- The theme `Theme.JavaApp` in `JavaApp/src/main/res/values/themes.xml` (based on `Theme.Material3.DayNight`) maps the
+  color-roles of Material 3 (`colorPrimary`, `colorSurface`, ...) once to these colors. Android takes the palette of
+  the active theme-mode, and every page and component takes its colors from the theme, so no layout defines a color.
+- The page offers the theme-modes `System` (follow the operating-system, the default), `Light` and `Dark` as a
+  `MaterialButtonToggleGroup`, which shows all of them and checks the active one. `AppTheme` stores the choice in the
+  SharedPreferences of the app and applies it via `AppCompatDelegate.setDefaultNightMode`; `JavaAppApplication` applies
+  the stored choice when the app starts, before the first page is shown.
+
+## Translations
+
+Every text which the app shows is a text-resource in `JavaApp/src/main/res/values/strings.xml` (english, which is the
+fallback-language). `Other/CommonTasks.py` calls `organize_translations` of ScriptCollection, which
+
+- writes these texts into `Other/Resources/Translations/messages.xlf` (XLIFF 2) and creates and synchronizes
+  `messages.<culture>.xlf` for every available culture,
+- generates the localized resources (`JavaApp/src/main/res/values-<culture>`) out of the translations in these files,
+- generates the list of the available cultures (`JavaApp/src/main/res/values/available_cultures.xml`) and the
+  translation-state (`Other/Resources/TranslationState`).
+
+The generated files must not be modified manually; the translations are filled into the xlf-files by a
+translation-service. Android selects a text in the order culture (for example `de-AT`), language (`de`), english.
+
+The user chooses the language on the page (`System` or one of the available cultures). `AppCulture` applies it via
+`AppCompatDelegate.setApplicationLocales`; on android 13 and newer the operating-system stores the choice, on android 12
+and older AppCompat does (the service `AppLocalesMetadataHolderService` with `autoStoreLocales` in the manifest).
 
 ## Build and test
 

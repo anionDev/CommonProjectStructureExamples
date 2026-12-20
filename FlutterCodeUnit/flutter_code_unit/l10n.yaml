@@ -1,0 +1,16 @@
+# Configures "flutter gen-l10n", which generates the class AppLocalizations (lib/l10n/app_localizations*.dart) out of
+# the arb-files in lib/l10n. The generation runs automatically on "flutter pub get", "flutter test" and
+# "flutter build" because pubspec.yaml sets "flutter.generate: true".
+#
+# app_en.arb is the template: it defines which texts exist and their english texts. All other arb-files are
+# maintained by Other/CommonTasks.py (ScriptCollection's organize_translations) out of the xlf-files in
+# Other/Resources/Translations and must not be edited by hand.
+arb-dir: lib/l10n
+template-arb-file: app_en.arb
+output-localization-file: app_localizations.dart
+output-class: AppLocalizations
+# "en" is the fallback-language: a device-culture whose language is not available at all resolves to "en"
+# because Flutter falls back to the first supported locale.
+preferred-supported-locales:
+  - en
+nullable-getter: false

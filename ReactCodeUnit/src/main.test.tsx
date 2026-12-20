@@ -1,10 +1,19 @@
 import { screen } from '@testing-library/react';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
+import { mockMatchMedia } from './test-support';
 
+// "main" can be imported only once per test-file, because the elements of "@material/web" which it imports can be
+// registered only once per page. The case of a missing root-element is tested in "main-without-root.test.tsx".
 describe('main', () => {
-  beforeEach(() => vi.resetModules());
+  beforeEach(() => {
+    localStorage.clear();
+    mockMatchMedia(false);
+  });
 
-  afterEach(() => document.body.replaceChildren());
+  afterEach(() => {
+    document.body.replaceChildren();
+    vi.unstubAllGlobals();
+  });
 
   it('renders the application into the root-element', async () => {
     const rootElement = document.createElement('div');
@@ -14,9 +23,5 @@ describe('main', () => {
     await import('./main');
 
     expect(await screen.findByRole('heading', { name: 'Hello World!' })).toBeDefined();
-  });
-
-  it('fails if the root-element does not exist', async () => {
-    await expect(import('./main')).rejects.toThrow('The element with the id "root" does not exist.');
   });
 });

@@ -10,6 +10,7 @@ The following tools from the [tools-list](https://github.com/anionDev/ScriptColl
 - `python`
 - `scriptcollection`
 - `flutter`
+- `vl2svg` (renders the translation-state-diagram, see [index.md](./index.md))
 
 The `linux`-build-target additionally needs the Linux-desktop-toolchain (see `flutter doctor` for the exact package-list of
 your distribution, e.g. `clang`, `cmake`, `ninja-build`, `pkg-config`, `libgtk-3-dev`).

@@ -4,18 +4,20 @@
   "type": "module",
   "scripts": {
     "build": "npm run build-QualityCheck",
-    "build-Development": "tsc && vite build --mode Development",
-    "build-QualityCheck": "tsc && vite build --mode QualityCheck",
-    "build-Productive": "tsc && vite build --mode Productive",
+    "build-Development": "tsc && tsc -p scripts && vite build --mode Development",
+    "build-QualityCheck": "tsc && tsc -p scripts && vite build --mode QualityCheck",
+    "build-Productive": "tsc && tsc -p scripts && vite build --mode Productive",
     "test": "npm run test-QualityCheck",
     "test-Development": "vitest run --coverage --mode Development",
     "test-QualityCheck": "vitest run --coverage --mode QualityCheck",
     "test-Productive": "vitest run --coverage --mode Productive",
     "lint": "eslint .",
+    "extract-translations": "node scripts/extract-translations.ts",
     "start": "vite --mode Development"
   },
   "private": true,
   "dependencies": {
+    "@material/web": "2.5.0",
     "react": "19.3.1",
     "react-dom": "19.3.1"
   },
@@ -23,6 +25,7 @@
     "@eslint/js": "10.0.1",
     "@testing-library/dom": "10.4.2",
     "@testing-library/react": "16.3.3",
+    "@types/node": "22.20.8",
     "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
     "@vitejs/plugin-react": "6.3.1",

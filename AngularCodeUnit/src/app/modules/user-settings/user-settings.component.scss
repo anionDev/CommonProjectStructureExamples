@@ -19,6 +19,11 @@
   gap: 16px;
 }
 
+/* One row per setting: the rows are separated so that the controls of two settings do not touch each other. */
+.setting + .setting {
+  margin-top: 16px;
+}
+
 .setting-label {
   /* A system-token of the theme, so the label follows the chosen color-scheme. */
   color: var(--mat-sys-on-surface);

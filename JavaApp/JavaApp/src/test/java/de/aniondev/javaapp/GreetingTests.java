@@ -10,23 +10,25 @@ import org.junit.Test;
  */
 public class GreetingTests {
 
+    private static final String FORMAT = "Hello %1$s!";
+
     @Test
     public void greetingContainsTheName() {
-        assertEquals("Hello World!", Greeting.create("World"));
+        assertEquals("Hello World!", Greeting.create(FORMAT, "World"));
     }
 
     @Test
     public void whitespaceAroundTheNameIsRemoved() {
-        assertEquals("Hello World!", Greeting.create("  World "));
+        assertEquals("Hello World!", Greeting.create(FORMAT, "  World "));
     }
 
     @Test
     public void emptyNameIsRejected() {
-        assertThrows(IllegalArgumentException.class, () -> Greeting.create(" "));
+        assertThrows(IllegalArgumentException.class, () -> Greeting.create(FORMAT, " "));
     }
 
     @Test
     public void missingNameIsRejected() {
-        assertThrows(IllegalArgumentException.class, () -> Greeting.create(null));
+        assertThrows(IllegalArgumentException.class, () -> Greeting.create(FORMAT, null));
     }
 }

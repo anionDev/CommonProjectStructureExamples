@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The palette of the dark-mode: the only place where the colors of the app are defined. It defines the same color-names as
+     the palette of the light-mode ("values/colors.xml"). "values/themes.xml" maps them to the
+     color-roles of Material 3. The values are the baseline-scheme of Material 3. -->
+<resources>
+    <color name="primary">#FFD0BCFF</color>
+    <color name="on_primary">#FF381E72</color>
+    <color name="primary_container">#FF4F378B</color>
+    <color name="on_primary_container">#FFEADDFF</color>
+    <color name="primary_inverse">#FF6750A4</color>
+    <color name="secondary">#FFCCC2DC</color>
+    <color name="on_secondary">#FF332D41</color>
+    <color name="secondary_container">#FF4A4458</color>
+    <color name="on_secondary_container">#FFE8DEF8</color>
+    <color name="tertiary">#FFEFB8C8</color>
+    <color name="on_tertiary">#FF492532</color>
+    <color name="tertiary_container">#FF633B48</color>
+    <color name="on_tertiary_container">#FFFFD8E4</color>
+    <color name="error">#FFF2B8B5</color>
+    <color name="on_error">#FF601410</color>
+    <color name="error_container">#FF8C1D18</color>
+    <color name="on_error_container">#FFF9DEDC</color>
+    <color name="background">#FF141218</color>
+    <color name="on_background">#FFE6E0E9</color>
+    <color name="surface">#FF141218</color>
+    <color name="on_surface">#FFE6E0E9</color>
+    <color name="surface_variant">#FF49454F</color>
+    <color name="on_surface_variant">#FFCAC4D0</color>
+    <color name="surface_inverse">#FFE6E0E9</color>
+    <color name="on_surface_inverse">#FF322F35</color>
+    <color name="surface_dim">#FF141218</color>
+    <color name="surface_bright">#FF3B383E</color>
+    <color name="surface_container_lowest">#FF0F0D13</color>
+    <color name="surface_container_low">#FF1D1B20</color>
+    <color name="surface_container">#FF211F26</color>
+    <color name="surface_container_high">#FF2B2930</color>
+    <color name="surface_container_highest">#FF36343B</color>
+    <color name="outline">#FF938F99</color>
+    <color name="outline_variant">#FF49454F</color>
+</resources>

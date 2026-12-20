@@ -1,0 +1,21 @@
+/* The layout of the page. Colors are only read from the palettes (see "src/theme/palettes.css"), never defined here. */
+
+body {
+  margin: 0;
+  background-color: var(--md-sys-color-background);
+  color: var(--md-sys-color-on-background);
+  font-family: system-ui, sans-serif;
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 16px;
+  padding: 16px;
+}
+
+main {
+  padding: 0 16px 16px;
+}

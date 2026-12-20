@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0" srcLang="en">
+  <file id="messages" original="src/i18n/messages.ts">
+    <unit id="app.click-count">
+      <segment>
+        <source>Clicked {count} times</source>
+      </segment>
+    </unit>
+    <unit id="app.greeting">
+      <segment>
+        <source>Hello World!</source>
+      </segment>
+    </unit>
+    <unit id="culture.label">
+      <segment>
+        <source>Language</source>
+      </segment>
+    </unit>
+    <unit id="culture.system">
+      <segment>
+        <source>System language</source>
+      </segment>
+    </unit>
+    <unit id="theme-mode.dark">
+      <segment>
+        <source>Dark</source>
+      </segment>
+    </unit>
+    <unit id="theme-mode.label">
+      <segment>
+        <source>Color scheme</source>
+      </segment>
+    </unit>
+    <unit id="theme-mode.light">
+      <segment>
+        <source>Light</source>
+      </segment>
+    </unit>
+    <unit id="theme-mode.system">
+      <segment>
+        <source>System</source>
+      </segment>
+    </unit>
+  </file>
+</xliff>
